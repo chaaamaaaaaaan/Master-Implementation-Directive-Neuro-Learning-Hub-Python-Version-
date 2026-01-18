@@ -205,3 +205,22 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Neuro-Learning Hub specific
+learning_data.db
+learning_data.db-journal
+*.db
+*.db-journal
+
+# User data and configurations
+user_config.json
+user_profiles/
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS specific
+.DS_Store
+Thumbs.db
+desktop.ini
